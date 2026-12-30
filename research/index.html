@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+
+
+
+<title>Research | Zhenghao Jin</title>
+<meta name="description" content="Zhenghao Jin’s research on agentic robotics, multi-view 6D object pose estimation, autonomous driving, and semantic communication.">
+<meta name="author" content="Zhenghao Jin">
+<link rel="canonical" href="https://noahhhhhjin.github.io/research/">
+<meta property="og:site_name" content="Zhenghao Jin">
+<meta property="og:title" content="Research | Zhenghao Jin">
+<meta property="og:description" content="Zhenghao Jin’s research on agentic robotics, multi-view 6D object pose estimation, autonomous driving, and semantic communication.">
+<meta property="og:url" content="https://noahhhhhjin.github.io/research/">
+<meta property="og:image" content="https://noahhhhhjin.github.io/images/zhenghao-jin.jpg">
+<meta property="og:type" content="website">
+
+
+  <link rel="stylesheet" href="/assets/css/fontawesome.css">
+  <link rel="stylesheet" href="/assets/css/profile.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="site-name" href="/">Zhenghao Jin</a>
+      
+        <a href="/publications/">Publications</a>
+      
+        <a href="/research/" aria-current="page">Research</a>
+      
+        <a href="/#education">Education</a>
+      
+        <a href="/photography/">Photography</a>
+      
+    </nav>
+  </header>
+  <div class="wrap columns">
+    <aside class="profile" aria-label="Author profile">
+      
+        <div class="portrait">
+          <img src="/images/zhenghao-jin.jpg" alt="Zhenghao Jin">
+        </div>
+      
+      <div class="identity">
+        <p class="author-name">Zhenghao Jin</p>
+        <p>M.S. student in Robotics</p>
+      </div>
+      <ul class="contacts">
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Ann Arbor, Michigan</li>
+        <li><i class="fa-solid fa-building-columns" aria-hidden="true"></i><a href="https://robotics.umich.edu/">University of Michigan</a></li>
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:noahjin@umich.edu">noahjin@umich.edu</a></li>
+        
+          <li><i class="fa-brands fa-google-scholar" aria-hidden="true"></i><a href="https://scholar.google.com/citations?user=BgguobMAAAAJ">Google Scholar</a></li>
+        
+        <li><i class="fa-brands fa-github" aria-hidden="true"></i><a href="https://github.com/noahhhhhjin">GitHub</a></li>
+      </ul>
+    </aside>
+    <main id="content">
+      <h1>Research</h1>
+      <h2 id="agentic-robotics"><a href="#agentic-robotics"></a>Agentic robotics</h2>
+
+<p><em>University of Michigan · Aug 2026–present · Working paper</em></p>
+
+<p>This project investigates how robotic agents can learn from interaction with their environment to identify which visual cues matter for a given task. In robotic manipulation, the focus is on how agents use these cues to assess progress toward a goal and adapt their actions when outcomes differ from expectations.</p>
+
+<h2 id="multi-view-6d-object-pose-estimation-for-real-to-sim"><a href="#multi-view-6d-object-pose-estimation-for-real-to-sim"></a>Multi-view 6D object pose estimation for real-to-sim</h2>
+
+<p><em>Fudan University · May–Sep 2026 · Working paper</em></p>
+
+<p>The system uses differentiable rendering to estimate 6D object poses and hinge angles jointly from six RGB-D views. It tracks rigid and articulated objects through hand occlusions and exports trajectories aligned with CAD models for replay in simulation.</p>
+
+<figure>
+  <a href="/images/multi-view-pose.webp" aria-label="View the full-size pose tracking animation">
+    <img src="/images/multi-view-pose.webp" width="1536" height="612" alt="Six camera views show CAD outlines tracking a pair of pliers as a hand moves them." />
+  </a>
+  <figcaption>Sequential (top) and joint (bottom) estimation of the pliers’ 6D pose and hinge angle.</figcaption>
+</figure>
+
+<h2 id="closed-loop-robustness-in-autonomous-driving"><a href="#closed-loop-robustness-in-autonomous-driving"></a>Closed-loop robustness in autonomous driving</h2>
+
+<p><em>Fudan University · Oct 2025–Aug 2026</em></p>
+
+<p>Bench2Drive-Robust evaluates autonomous driving policies under camera failures, localization errors, and control delays across 220 closed-loop routes in CARLA. Tests of four driving agents showed that strong performance under nominal conditions did not consistently predict robustness to these disturbances.</p>
+
+<p><a href="https://github.com/Thinklab-SJTU/Bench2Drive-Robust">Project repository</a></p>
+
+<figure>
+    <a href="/images/bench2drive-robust.png" aria-label="View the full Bench2Drive-Robust overview"><img src="/images/bench2drive-robust.png" alt="Diagram of camera, localization, speed, and latency disturbances tested in a closed-loop driving simulator." /></a>
+    <figcaption><a href="https://github.com/Thinklab-SJTU/Bench2Drive-Robust">Bench2Drive-Robust</a> · Sensor and timing perturbations in the closed-loop evaluation.</figcaption>
+  </figure>
+
+<h2 id="mask-aware-semantic-communication-for-remote-sensing"><a href="#mask-aware-semantic-communication-for-remote-sensing"></a>Mask-aware semantic communication for remote sensing</h2>
+
+<p><em>Duke Kunshan University · Undergraduate Signature Work · <a href="https://doi.org/10.1109/ICC59461.2026.11587575">IEEE ICC 2026</a></em></p>
+
+<p>MASC uses a vision-language model to identify task-relevant objects and a segmentation model to locate them in the image. To preserve detail in these regions under limited bandwidth, the training loss assigns greater weight to reconstruction errors within the corresponding masks.</p>
+
+<div class="figure-switcher" role="group" aria-label="MASC figures">
+  <input type="radio" name="masc-figure" id="masc-architecture" aria-controls="masc-fig2" checked="" />
+  <label for="masc-architecture">Architecture</label>
+  <input type="radio" name="masc-figure" id="masc-results" aria-controls="masc-fig7" />
+  <label for="masc-results">Reconstructions</label>
+  <figure id="masc-fig2">
+    <a href="/images/masc-fig2.png" aria-label="View the full MASC architecture">
+      <img src="/images/masc-fig2.png" width="3782" height="1500" loading="lazy" alt="A vision-language model produces labels that guide segmentation. The resulting masks guide the encoder before wireless transmission and decoding." />
+    </a>
+    <figcaption>Fig. 2. How MASC uses a task prompt to guide image compression.</figcaption>
+  </figure>
+  <figure id="masc-fig7">
+    <a href="/images/masc-fig7.png" aria-label="View the image reconstruction comparison at full size">
+      <img src="/images/masc-fig7.png" width="561" height="329" loading="lazy" alt="At 4 dB, the bed is clearly visible in the MASC reconstruction, while noise obscures it in the JPEG 2000 reconstruction." />
+    </a>
+    <figcaption>Fig. 7. MASC and JPEG 2000 (JP2) reconstructions at signal-to-noise ratios of 2–10 dB.</figcaption>
+  </figure>
+</div>
+
+    </main>
+  </div>
+  <footer><div class="wrap">&copy; 2026 Zhenghao Jin. Powered by <a href="https://jekyllrb.com/">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">Academic Pages</a>.</div></footer>
+</body>
+</html>
