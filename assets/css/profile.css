@@ -75,27 +75,21 @@ main p { margin: 0 0 1.3em; }
 .research-media { display: block; min-width: 0; }
 .research-media > * { display: block; width: 100%; height: auto; }
 .research-media video { aspect-ratio: 2; border-radius: .35rem; }
-.research-media .robot-preview {
+.research-media .robot-preview,
+.robot-setup img {
   aspect-ratio: 1.1;
   object-fit: cover;
   object-position: center 16%;
   border-radius: .35rem;
 }
-figure.robot-setup { float: right; width: 28%; margin: .25rem 0 1rem 1.4rem; }
-.robot-setup img { width: 100%; border-radius: .35rem; }
+figure.robot-setup { float: right; width: min(25%, 8rem); margin: .25rem 0 1.4rem 1.4rem; }
+.robot-setup img { width: 100%; height: auto; }
 .robot-setup ~ h2 { clear: both; }
-.scores { width: 100%; margin-block: 1rem 1.25rem; border-collapse: collapse; font-size: .88rem; font-variant-numeric: tabular-nums; }
-.scores th, .scores td { text-align: right; padding: .38rem .25rem; border-bottom: 1px solid var(--line); }
-.scores th:first-child { text-align: left; }
-.scores tbody th { font-weight: 400; }
-.scores caption { text-align: left; margin-bottom: .45rem; }
 @media (max-width: 38rem) {
   .research-highlights a { grid-template-columns: 1fr; gap: .65rem; font-size: 1rem; }
   .research-media { width: min(100%, 23rem); justify-self: center; }
   .research-highlights .robot-preview { max-width: 323px; margin-inline: auto; }
   figure.robot-setup { float: none; width: min(65%, 13rem); margin: 1rem auto; }
-  .scores { font-size: clamp(.74rem, 3.4vw, .88rem); }
-  .scores th, .scores td { padding-inline: .1rem; }
 }
 .papers { margin: 0; font-size: .9rem; }
 .papers li { margin: 0 0 1rem; }
