@@ -48,6 +48,55 @@ h1, h2 { line-height: 1.2; }
 h1 { font-size: 1.25rem; margin: 0 0 1.2rem; }
 h2 { font-size: 1.25rem; border-bottom: 1px solid var(--line); padding-bottom: .38rem; margin: 1.65rem 0 .65rem; }
 main p { margin: 0 0 1.3em; }
+.research-highlights {
+  list-style: none;
+  margin: 1.1rem 0 1.8rem;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+.research-highlights a {
+  display: grid;
+  grid-template-columns: 31% 1fr;
+  align-items: center;
+  gap: 1.25rem;
+  color: inherit;
+  text-decoration: none;
+  font-size: .93rem;
+}
+.research-highlights strong {
+  display: block;
+  margin-bottom: .25rem;
+  color: var(--link);
+  font-size: 1rem;
+  line-height: 1.3;
+}
+.research-highlights a:is(:hover, :focus-visible) strong { text-decoration: underline; }
+.research-media { display: block; min-width: 0; }
+.research-media > * { display: block; width: 100%; height: auto; }
+.research-media video { aspect-ratio: 2; border-radius: .35rem; }
+.research-media .robot-preview {
+  aspect-ratio: 1.1;
+  object-fit: cover;
+  object-position: center 16%;
+  border-radius: .35rem;
+}
+figure.robot-setup { float: right; width: 28%; margin: .25rem 0 1rem 1.4rem; }
+.robot-setup img { width: 100%; border-radius: .35rem; }
+.robot-setup ~ h2 { clear: both; }
+.scores { width: 100%; margin-block: 1rem 1.25rem; border-collapse: collapse; font-size: .88rem; font-variant-numeric: tabular-nums; }
+.scores th, .scores td { text-align: right; padding: .38rem .25rem; border-bottom: 1px solid var(--line); }
+.scores th:first-child { text-align: left; }
+.scores tbody th { font-weight: 400; }
+.scores caption { text-align: left; margin-bottom: .45rem; }
+@media (max-width: 38rem) {
+  .research-highlights a { grid-template-columns: 1fr; gap: .65rem; font-size: 1rem; }
+  .research-media { width: min(100%, 23rem); justify-self: center; }
+  .research-highlights .robot-preview { max-width: 323px; margin-inline: auto; }
+  figure.robot-setup { float: none; width: min(65%, 13rem); margin: 1rem auto; }
+  .scores { font-size: clamp(.74rem, 3.4vw, .88rem); }
+  .scores th, .scores td { padding-inline: .1rem; }
+}
 .papers { margin: 0; font-size: .9rem; }
 .papers li { margin: 0 0 1rem; }
 .papers a { font-weight: 400; }
