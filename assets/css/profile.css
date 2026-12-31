@@ -85,13 +85,13 @@ main p { margin: 0 0 1.3em; }
 }
 div.robot-setup {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) min(28%, 120px);
+  grid-template-columns: minmax(0, 1fr) min(28%, 190px);
   align-items: start;
   column-gap: clamp(.85rem, 3vw, 1.6rem);
 }
-.robot-setup video { max-width: 120px; min-width: 0; margin-top: .25rem; justify-self: end; }
+.robot-setup video { max-width: 190px; min-width: 0; margin-top: .25rem; justify-self: end; }
 /* Cached Research pages put the video first, inside a figure. */
-figure.robot-setup { float: right; width: min(28%, 120px); margin: 0 0 1rem 1rem; }
+figure.robot-setup { float: right; width: min(28%, 190px); margin: 0 0 1rem 1rem; }
 figure.robot-setup figcaption { text-align: center; font-size: .8rem; }
 figure.robot-setup ~ h2 { clear: both; }
 .robot-setup p { margin-bottom: .65rem; }
