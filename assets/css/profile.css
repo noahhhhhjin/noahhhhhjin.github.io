@@ -76,14 +76,15 @@ main p { margin: 0 0 1.3em; }
 .research-media > * { display: block; width: 100%; height: auto; }
 .research-media video { aspect-ratio: 2; border-radius: .35rem; }
 .research-media .robot-preview,
-.robot-setup img {
-  aspect-ratio: 1.1;
-  object-fit: cover;
-  object-position: center 16%;
+.robot-setup video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 512 / 544;
   border-radius: .35rem;
 }
-figure.robot-setup { float: right; width: min(25%, 8rem); margin: .25rem 0 1.4rem 1.4rem; }
-.robot-setup img { width: 100%; height: auto; }
+figure.robot-setup { float: right; width: min(35%, 12rem); margin: .25rem 0 1.4rem 1.4rem; }
+.robot-setup figcaption { margin-top: .3rem; text-align: center; }
 .robot-setup ~ h2 { clear: both; }
 @media (max-width: 38rem) {
   .research-highlights a { grid-template-columns: 1fr; gap: .65rem; font-size: 1rem; }
