@@ -83,13 +83,17 @@ main p { margin: 0 0 1.3em; }
   aspect-ratio: 512 / 544;
   border-radius: .35rem;
 }
-.robot-setup {
+div.robot-setup {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(6rem, 24%, 8.25rem);
+  grid-template-columns: minmax(0, 1fr) min(28%, 120px);
   align-items: start;
   column-gap: clamp(.85rem, 3vw, 1.6rem);
 }
-.robot-setup video { margin-top: .25rem; }
+.robot-setup video { max-width: 120px; min-width: 0; margin-top: .25rem; justify-self: end; }
+/* Cached Research pages put the video first, inside a figure. */
+figure.robot-setup { float: right; width: min(28%, 120px); margin: 0 0 1rem 1rem; }
+figure.robot-setup figcaption { text-align: center; font-size: .8rem; }
+figure.robot-setup ~ h2 { clear: both; }
 .robot-setup p { margin-bottom: .65rem; }
 .robot-setup p:last-child { margin-bottom: 0; }
 .clip-link { display: inline-flex; gap: .42em; align-items: center; font-size: .88rem; text-decoration: none; }
